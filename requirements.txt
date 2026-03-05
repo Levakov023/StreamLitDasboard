@@ -1,0 +1,6 @@
+streamlit
+pandas
+fastapi
+uvicorn[standard]
+numpy
+statsmodels
